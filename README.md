@@ -28,7 +28,7 @@ This repository, "__[extras](https://github.com/phpMussel/extras)__", is a repos
 - **[Italiano](https://github.com/phpMussel/Docs/blob/master/readme.it.md)**
 - **[日本語](https://github.com/phpMussel/Docs/blob/master/readme.ja.md)**
 - **[한국어](https://github.com/phpMussel/Docs/blob/master/readme.ko.md)**
-- **[Nederlandse](https://github.com/phpMussel/Docs/blob/master/readme.nl.md)**
+- **[Nederlands](https://github.com/phpMussel/Docs/blob/master/readme.nl.md)**
 - **[Português](https://github.com/phpMussel/Docs/blob/master/readme.pt.md)**
 - **[Русский](https://github.com/phpMussel/Docs/blob/master/readme.ru.md)**
 - **[اردو](https://github.com/phpMussel/Docs/blob/master/readme.ur.md)**
@@ -50,4 +50,4 @@ This repository, "__[extras](https://github.com/phpMussel/extras)__", is a repos
 ---
 
 
-Last Updated: 9 December 2026 (2026.12.09).
+Last Updated: 14 December 2026 (2026.12.14).
